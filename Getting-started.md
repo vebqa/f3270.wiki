@@ -13,4 +13,8 @@ Install a test system
 + configure your music sp system
 ++ set the gui server port in to 23: remote3270port 23
 
-Start testing...!
+Start testing...
++ create junit launch configuration for MusicTest
+`-Dhost.client.path=C:\\Tools\\wc3270-3.6ga5-noinstall-32\\ws3270.exe
+-Dhost.app.user=$000
+-Dhost.app.password=music`
