@@ -13,7 +13,7 @@ Install a test system
 + configure your music sp system
 + set the gui server port in to 23: remote3270port 23
 
-![](doc/musicsp.png)
+![](https://github.com/vebqa/f3270/blob/master/doc/musicsp.png)
 
 Start testing...
 + create junit launch configuration for MusicTest
