@@ -12,6 +12,7 @@ Install a test system
 + install the music sp demo system from this location: http://www.canpub.com/teammpg/de/sim390/
 + configure your music sp system
 ++ set the gui server port in to 23: remote3270port 23
+![](doc/musicsp.png)
 
 Start testing...
 + create junit launch configuration for MusicTest
