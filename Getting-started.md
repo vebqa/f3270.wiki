@@ -15,8 +15,7 @@ Install a test system
 
 Start testing...
 + create junit launch configuration for MusicTest
-`-Dhost.client.path=C:\\Tools\\wc3270-3.6ga5-noinstall-32\\ws3270.exe
-
+`
+-Dhost.client.path=C:\\Tools\\wc3270-3.6ga5-noinstall-32\\ws3270.exe
 -Dhost.app.user=$000
-
 -Dhost.app.password=music`
