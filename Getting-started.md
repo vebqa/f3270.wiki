@@ -12,11 +12,15 @@ Install a test system
 + install the music sp demo system from this location: http://www.canpub.com/teammpg/de/sim390/
 + configure your music sp system
 + set the gui server port in to 23: remote3270port 23
-
++ start the music system.
+![](https://github.com/vebqa/f3270/blob/master/doc/musicsp_console.png)
 ![](https://github.com/vebqa/f3270/blob/master/doc/musicsp.png)
 
 Start testing...
 + create junit launch configuration for MusicTest
++ point the client path to your local s3270.exe file:
 `-Dhost.client.path=pathTo\\ws3270.exe`
++ the standard user for a local music system (see: music documentation):
 `-Dhost.app.user=$000`
++ the standard user password for a local music system (see: music documentation):
 `-Dhost.app.password=music`
