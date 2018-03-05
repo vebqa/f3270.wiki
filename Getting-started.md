@@ -14,7 +14,10 @@ Install a test system
 + set the gui server port in to 23: remote3270port 23
 + start the music system.
 ![](https://github.com/vebqa/f3270/blob/master/doc/musicsp_console.png)
++ check that the remote 3270 listene is installed on port 23
 ![](https://github.com/vebqa/f3270/blob/master/doc/musicsp.png)
++ you can start a terminal with File=>Add a local 3270 session=><Select a model>
+
 
 Start testing...
 + create junit launch configuration for MusicTest
