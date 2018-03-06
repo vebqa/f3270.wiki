@@ -8,6 +8,7 @@
 # Download s3270 client
 + download the latest stable version of x3270 from their project page: http://x3270.bgp.nu
 + extract the files somewhere on your local disk
++ tested with versions 3.5 & 3.6
 
 # Install a test system
 + install the music sp demo system from this location: http://www.canpub.com/teammpg/de/sim390/
